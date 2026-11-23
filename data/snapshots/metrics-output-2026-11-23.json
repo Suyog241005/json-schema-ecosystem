@@ -1,0 +1,83 @@
+{
+  "timestamp": "2026-11-23T05:29:36.644Z",
+  "ajv": {
+    "package": "ajv",
+    "weeklyDownloads": 547769436,
+    "marketShare": "98.4%"
+  },
+  "hyperjump": {
+    "package": "@hyperjump/json-schema",
+    "weeklyDownloads": 497334,
+    "marketShare": "0.1%"
+  },
+  "jsonschema": {
+    "package": "jsonschema",
+    "weeklyDownloads": 8640567,
+    "marketShare": "1.6%"
+  },
+  "githubRepoCount": 5434,
+  "githubHealth": {
+    "active": 67,
+    "stale": 33,
+    "healthPercentage": "67.0"
+  },
+  "languages": [
+    {
+      "name": "TypeScript",
+      "count": 33
+    },
+    {
+      "name": "Python",
+      "count": 22
+    },
+    {
+      "name": "JavaScript",
+      "count": 15
+    },
+    {
+      "name": "Go",
+      "count": 10
+    },
+    {
+      "name": "Java",
+      "count": 5
+    },
+    {
+      "name": "C++",
+      "count": 3
+    },
+    {
+      "name": "PHP",
+      "count": 3
+    },
+    {
+      "name": "Clojure",
+      "count": 2
+    },
+    {
+      "name": "Ruby",
+      "count": 2
+    },
+    {
+      "name": "Other",
+      "count": 1
+    },
+    {
+      "name": "Rust",
+      "count": 1
+    },
+    {
+      "name": "C#",
+      "count": 1
+    },
+    {
+      "name": "Vue",
+      "count": 1
+    },
+    {
+      "name": "Swift",
+      "count": 1
+    }
+  ],
+  "drafts": []
+}

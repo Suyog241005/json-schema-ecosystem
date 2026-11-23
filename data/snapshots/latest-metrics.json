@@ -1,25 +1,25 @@
 {
-  "timestamp": "2026-11-16T04:31:44.431Z",
+  "timestamp": "2026-11-23T05:29:36.644Z",
   "ajv": {
     "package": "ajv",
-    "weeklyDownloads": 524489698,
+    "weeklyDownloads": 547769436,
     "marketShare": "98.4%"
   },
   "hyperjump": {
     "package": "@hyperjump/json-schema",
-    "weeklyDownloads": 478701,
+    "weeklyDownloads": 497334,
     "marketShare": "0.1%"
   },
   "jsonschema": {
     "package": "jsonschema",
-    "weeklyDownloads": 8277239,
+    "weeklyDownloads": 8640567,
     "marketShare": "1.6%"
   },
-  "githubRepoCount": 5295,
+  "githubRepoCount": 5434,
   "githubHealth": {
-    "active": 69,
-    "stale": 31,
-    "healthPercentage": "69.0"
+    "active": 67,
+    "stale": 33,
+    "healthPercentage": "67.0"
   },
   "languages": [
     {
@@ -28,11 +28,11 @@
     },
     {
       "name": "Python",
-      "count": 23
+      "count": 22
     },
     {
       "name": "JavaScript",
-      "count": 14
+      "count": 15
     },
     {
       "name": "Go",
