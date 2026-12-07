@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T05:55:09.298Z",
+  "timestamp": "2026-12-07T05:56:48.990Z",
   "languageDistribution": {
     "languages": [
       {
@@ -120,17 +120,17 @@
       "releasesLastMonth": 0,
       "avgReleasesPerMonth": 5.67,
       "lastReleaseDate": "2026-01-07T13:41:11Z",
-      "daysSinceLastRelease": 327,
+      "daysSinceLastRelease": 334,
       "status": "stale",
       "trend": "flat"
     },
     {
       "implementation": "opis/json-schema",
-      "releasesThisMonth": 3,
-      "releasesLastMonth": 0,
+      "releasesThisMonth": 2,
+      "releasesLastMonth": 1,
       "avgReleasesPerMonth": 1.75,
       "lastReleaseDate": "2026-11-24T20:18:25Z",
-      "daysSinceLastRelease": 6,
+      "daysSinceLastRelease": 13,
       "status": "active",
       "trend": "up"
     },
@@ -140,28 +140,28 @@
       "releasesLastMonth": 0,
       "avgReleasesPerMonth": 0.17,
       "lastReleaseDate": "2025-01-07T16:28:53Z",
-      "daysSinceLastRelease": 692,
+      "daysSinceLastRelease": 699,
       "status": "stale",
       "trend": "flat"
     },
     {
       "implementation": "jsoncons",
       "releasesThisMonth": 0,
-      "releasesLastMonth": 1,
+      "releasesLastMonth": 0,
       "avgReleasesPerMonth": 8.33,
       "lastReleaseDate": "2026-10-05T17:54:16Z",
-      "daysSinceLastRelease": 56,
+      "daysSinceLastRelease": 63,
       "status": "moderate",
-      "trend": "down"
+      "trend": "flat"
     },
     {
       "implementation": "networknt",
-      "releasesThisMonth": 1,
-      "releasesLastMonth": 3,
+      "releasesThisMonth": 0,
+      "releasesLastMonth": 1,
       "avgReleasesPerMonth": 8.33,
       "lastReleaseDate": "2026-11-03T20:11:09Z",
-      "daysSinceLastRelease": 27,
-      "status": "active",
+      "daysSinceLastRelease": 34,
+      "status": "moderate",
       "trend": "down"
     },
     {
@@ -170,7 +170,7 @@
       "releasesLastMonth": 0,
       "avgReleasesPerMonth": 0.25,
       "lastReleaseDate": "2023-04-06T12:34:59Z",
-      "daysSinceLastRelease": 1334,
+      "daysSinceLastRelease": 1341,
       "status": "stale",
       "trend": "flat"
     },
@@ -180,7 +180,7 @@
       "releasesLastMonth": 0,
       "avgReleasesPerMonth": 1.75,
       "lastReleaseDate": "2026-11-28T15:55:04Z",
-      "daysSinceLastRelease": 2,
+      "daysSinceLastRelease": 9,
       "status": "active",
       "trend": "up"
     },
@@ -190,29 +190,29 @@
       "releasesLastMonth": 0,
       "avgReleasesPerMonth": 1.67,
       "lastReleaseDate": "2025-04-18T12:31:48Z",
-      "daysSinceLastRelease": 591,
+      "daysSinceLastRelease": 598,
       "status": "stale",
       "trend": "flat"
     },
     {
       "implementation": "sjf4j",
       "releasesThisMonth": 3,
-      "releasesLastMonth": 0,
-      "avgReleasesPerMonth": 1.67,
-      "lastReleaseDate": "2026-11-23T06:25:44Z",
+      "releasesLastMonth": 1,
+      "avgReleasesPerMonth": 1.75,
+      "lastReleaseDate": "2026-11-30T08:46:16Z",
       "daysSinceLastRelease": 7,
       "status": "active",
       "trend": "up"
     },
     {
       "implementation": "jsonschema-rs",
-      "releasesThisMonth": 21,
-      "releasesLastMonth": 37,
+      "releasesThisMonth": 25,
+      "releasesLastMonth": 12,
       "avgReleasesPerMonth": 8.33,
-      "lastReleaseDate": "2026-11-29T12:45:14Z",
-      "daysSinceLastRelease": 1,
+      "lastReleaseDate": "2026-12-04T02:01:51Z",
+      "daysSinceLastRelease": 4,
       "status": "active",
-      "trend": "down"
+      "trend": "up"
     },
     {
       "implementation": "kmp-validator",
@@ -220,7 +220,7 @@
       "releasesLastMonth": 0,
       "avgReleasesPerMonth": 2.58,
       "lastReleaseDate": "2026-06-07T21:01:04Z",
-      "daysSinceLastRelease": 176,
+      "daysSinceLastRelease": 183,
       "status": "stale",
       "trend": "flat"
     },
@@ -230,7 +230,7 @@
       "releasesLastMonth": 0,
       "avgReleasesPerMonth": 0.08,
       "lastReleaseDate": "2025-02-13T18:18:24Z",
-      "daysSinceLastRelease": 655,
+      "daysSinceLastRelease": 662,
       "status": "stale",
       "trend": "flat"
     },
@@ -240,7 +240,7 @@
       "releasesLastMonth": 0,
       "avgReleasesPerMonth": 1.67,
       "lastReleaseDate": "2026-08-06T09:16:56Z",
-      "daysSinceLastRelease": 116,
+      "daysSinceLastRelease": 123,
       "status": "stale",
       "trend": "flat"
     },
@@ -250,7 +250,7 @@
       "releasesLastMonth": 0,
       "avgReleasesPerMonth": 2.42,
       "lastReleaseDate": "2026-02-27T21:32:10Z",
-      "daysSinceLastRelease": 276,
+      "daysSinceLastRelease": 283,
       "status": "stale",
       "trend": "flat"
     },
@@ -260,7 +260,7 @@
       "releasesLastMonth": 0,
       "avgReleasesPerMonth": 2,
       "lastReleaseDate": "2023-10-22T11:38:11Z",
-      "daysSinceLastRelease": 1135,
+      "daysSinceLastRelease": 1142,
       "status": "stale",
       "trend": "flat"
     },
@@ -270,7 +270,7 @@
       "releasesLastMonth": 0,
       "avgReleasesPerMonth": 3.5,
       "lastReleaseDate": "2026-09-26T01:34:19Z",
-      "daysSinceLastRelease": 66,
+      "daysSinceLastRelease": 73,
       "status": "moderate",
       "trend": "flat"
     },
@@ -290,7 +290,7 @@
       "releasesLastMonth": 0,
       "avgReleasesPerMonth": 0.17,
       "lastReleaseDate": "2026-02-26T23:26:11Z",
-      "daysSinceLastRelease": 277,
+      "daysSinceLastRelease": 284,
       "status": "stale",
       "trend": "flat"
     },
@@ -306,23 +306,23 @@
     },
     {
       "implementation": "Corvus.JsonSchema",
-      "releasesThisMonth": 22,
-      "releasesLastMonth": 16,
+      "releasesThisMonth": 7,
+      "releasesLastMonth": 29,
       "avgReleasesPerMonth": 8.33,
-      "lastReleaseDate": "2026-11-19T22:44:20Z",
-      "daysSinceLastRelease": 11,
+      "lastReleaseDate": "2026-12-05T10:13:27Z",
+      "daysSinceLastRelease": 2,
       "status": "active",
-      "trend": "up"
+      "trend": "down"
     },
     {
       "implementation": "cfworker",
-      "releasesThisMonth": 21,
-      "releasesLastMonth": 0,
+      "releasesThisMonth": 3,
+      "releasesLastMonth": 19,
       "avgReleasesPerMonth": 8.33,
-      "lastReleaseDate": "2026-11-28T13:42:28Z",
-      "daysSinceLastRelease": 2,
+      "lastReleaseDate": "2026-12-04T05:27:57Z",
+      "daysSinceLastRelease": 4,
       "status": "active",
-      "trend": "up"
+      "trend": "down"
     },
     {
       "implementation": "ajv",
@@ -330,7 +330,7 @@
       "releasesLastMonth": 0,
       "avgReleasesPerMonth": 8.33,
       "lastReleaseDate": "2026-04-24T13:24:27Z",
-      "daysSinceLastRelease": 220,
+      "daysSinceLastRelease": 227,
       "status": "stale",
       "trend": "flat"
     },
@@ -340,7 +340,7 @@
       "releasesLastMonth": 0,
       "avgReleasesPerMonth": 0.17,
       "lastReleaseDate": "2025-10-06T14:10:23Z",
-      "daysSinceLastRelease": 420,
+      "daysSinceLastRelease": 427,
       "status": "stale",
       "trend": "flat"
     },
@@ -350,7 +350,7 @@
       "releasesLastMonth": 0,
       "avgReleasesPerMonth": 1.75,
       "lastReleaseDate": "2026-11-23T16:28:33Z",
-      "daysSinceLastRelease": 7,
+      "daysSinceLastRelease": 14,
       "status": "active",
       "trend": "up"
     },
@@ -360,7 +360,7 @@
       "releasesLastMonth": 0,
       "avgReleasesPerMonth": 6.17,
       "lastReleaseDate": "2026-11-14T23:10:14Z",
-      "daysSinceLastRelease": 16,
+      "daysSinceLastRelease": 23,
       "status": "active",
       "trend": "up"
     },
@@ -400,17 +400,17 @@
       "releasesLastMonth": 1,
       "avgReleasesPerMonth": 2.58,
       "lastReleaseDate": "2026-11-12T07:07:45Z",
-      "daysSinceLastRelease": 18,
+      "daysSinceLastRelease": 25,
       "status": "active",
       "trend": "flat"
     },
     {
       "implementation": "jsv",
       "releasesThisMonth": 4,
-      "releasesLastMonth": 2,
-      "avgReleasesPerMonth": 0.5,
-      "lastReleaseDate": "2026-11-23T11:43:41Z",
-      "daysSinceLastRelease": 7,
+      "releasesLastMonth": 3,
+      "avgReleasesPerMonth": 0.67,
+      "lastReleaseDate": "2026-12-03T09:55:24Z",
+      "daysSinceLastRelease": 4,
       "status": "active",
       "trend": "up"
     }
@@ -419,47 +419,47 @@
     {
       "implementation": "jsonschema (Python)",
       "thisMonth": 3,
-      "lastMonth": 3,
-      "twoMonthsAgo": 4,
-      "growthRate": 0,
-      "status": "stable",
+      "lastMonth": 2,
+      "twoMonthsAgo": 3,
+      "growthRate": 50,
+      "status": "growing",
       "totalUniqueContributors": 3
     },
     {
       "implementation": "opis/json-schema",
       "thisMonth": 3,
-      "lastMonth": 0,
+      "lastMonth": 2,
       "twoMonthsAgo": 0,
-      "growthRate": 100,
+      "growthRate": 50,
       "status": "growing",
       "totalUniqueContributors": 3
     },
     {
       "implementation": "boon",
-      "thisMonth": 2,
-      "lastMonth": 0,
+      "thisMonth": 0,
+      "lastMonth": 2,
       "twoMonthsAgo": 0,
-      "growthRate": 100,
-      "status": "growing",
-      "totalUniqueContributors": 2
+      "growthRate": -100,
+      "status": "declining",
+      "totalUniqueContributors": 0
     },
     {
       "implementation": "jsoncons",
-      "thisMonth": 4,
-      "lastMonth": 11,
-      "twoMonthsAgo": 2,
-      "growthRate": -63.64,
+      "thisMonth": 3,
+      "lastMonth": 10,
+      "twoMonthsAgo": 5,
+      "growthRate": -70,
       "status": "declining",
-      "totalUniqueContributors": 4
+      "totalUniqueContributors": 3
     },
     {
       "implementation": "networknt",
-      "thisMonth": 4,
+      "thisMonth": 5,
       "lastMonth": 8,
       "twoMonthsAgo": 3,
-      "growthRate": -50,
+      "growthRate": -37.5,
       "status": "declining",
-      "totalUniqueContributors": 4
+      "totalUniqueContributors": 5
     },
     {
       "implementation": "rc-circe",
@@ -499,12 +499,12 @@
     },
     {
       "implementation": "jsonschema-rs",
-      "thisMonth": 6,
-      "lastMonth": 2,
-      "twoMonthsAgo": 4,
-      "growthRate": 200,
+      "thisMonth": 10,
+      "lastMonth": 3,
+      "twoMonthsAgo": 2,
+      "growthRate": 233.33,
       "status": "growing",
-      "totalUniqueContributors": 6
+      "totalUniqueContributors": 10
     },
     {
       "implementation": "kmp-validator",
@@ -517,21 +517,21 @@
     },
     {
       "implementation": "blaze",
-      "thisMonth": 4,
+      "thisMonth": 3,
       "lastMonth": 2,
-      "twoMonthsAgo": 4,
-      "growthRate": 100,
+      "twoMonthsAgo": 3,
+      "growthRate": 50,
       "status": "growing",
-      "totalUniqueContributors": 4
+      "totalUniqueContributors": 3
     },
     {
       "implementation": "jsonschema (Go)",
-      "thisMonth": 3,
-      "lastMonth": 1,
+      "thisMonth": 2,
+      "lastMonth": 3,
       "twoMonthsAgo": 1,
-      "growthRate": 200,
-      "status": "growing",
-      "totalUniqueContributors": 3
+      "growthRate": -33.33,
+      "status": "declining",
+      "totalUniqueContributors": 2
     },
     {
       "implementation": "dev.harrel.json-schema",
@@ -598,12 +598,12 @@
     },
     {
       "implementation": "cfworker",
-      "thisMonth": 3,
+      "thisMonth": 4,
       "lastMonth": 4,
       "twoMonthsAgo": 0,
-      "growthRate": -25,
-      "status": "declining",
-      "totalUniqueContributors": 3
+      "growthRate": 0,
+      "status": "stable",
+      "totalUniqueContributors": 4
     },
     {
       "implementation": "ajv",
@@ -626,9 +626,9 @@
     {
       "implementation": "vscode-json-languageservice",
       "thisMonth": 9,
-      "lastMonth": 5,
-      "twoMonthsAgo": 7,
-      "growthRate": 80,
+      "lastMonth": 4,
+      "twoMonthsAgo": 8,
+      "growthRate": 125,
       "status": "growing",
       "totalUniqueContributors": 9
     },
@@ -643,20 +643,20 @@
     },
     {
       "implementation": "json_schemer",
-      "thisMonth": 2,
-      "lastMonth": 0,
+      "thisMonth": 1,
+      "lastMonth": 1,
       "twoMonthsAgo": 0,
-      "growthRate": 100,
-      "status": "growing",
-      "totalUniqueContributors": 2
+      "growthRate": 0,
+      "status": "stable",
+      "totalUniqueContributors": 1
     },
     {
       "implementation": "jsu",
       "thisMonth": 1,
-      "lastMonth": 0,
+      "lastMonth": 1,
       "twoMonthsAgo": 1,
-      "growthRate": 100,
-      "status": "growing",
+      "growthRate": 0,
+      "status": "stable",
       "totalUniqueContributors": 1
     },
     {
@@ -670,21 +670,21 @@
     },
     {
       "implementation": "swift-json-schema",
-      "thisMonth": 3,
-      "lastMonth": 4,
+      "thisMonth": 1,
+      "lastMonth": 5,
       "twoMonthsAgo": 1,
-      "growthRate": -25,
+      "growthRate": -80,
       "status": "declining",
-      "totalUniqueContributors": 3
+      "totalUniqueContributors": 1
     },
     {
       "implementation": "jsv",
-      "thisMonth": 4,
-      "lastMonth": 2,
-      "twoMonthsAgo": 2,
-      "growthRate": 100,
+      "thisMonth": 5,
+      "lastMonth": 3,
+      "twoMonthsAgo": 1,
+      "growthRate": 66.67,
       "status": "growing",
-      "totalUniqueContributors": 4
+      "totalUniqueContributors": 5
     }
   ],
   "testCoverageTrends": [
@@ -695,12 +695,6 @@
       "currentPercentage": 99.92,
       "changeFromLastWeek": 0,
       "trendLast8Weeks": [
-        {
-          "week": "2026-10-12",
-          "passed": 1276,
-          "total": 1277,
-          "percentage": 99.92
-        },
         {
           "week": "2026-10-19",
           "passed": 1276,
@@ -739,6 +733,12 @@
         },
         {
           "week": "2026-11-30",
+          "passed": 1276,
+          "total": 1277,
+          "percentage": 99.92
+        },
+        {
+          "week": "2026-12-07",
           "passed": 1276,
           "total": 1277,
           "percentage": 99.92
@@ -755,12 +755,6 @@
       "changeFromLastWeek": 0,
       "trendLast8Weeks": [
         {
-          "week": "2026-10-12",
-          "passed": 1194,
-          "total": 1273,
-          "percentage": 93.79
-        },
-        {
           "week": "2026-10-19",
           "passed": 1194,
           "total": 1273,
@@ -798,6 +792,12 @@
         },
         {
           "week": "2026-11-30",
+          "passed": 1194,
+          "total": 1273,
+          "percentage": 93.79
+        },
+        {
+          "week": "2026-12-07",
           "passed": 1194,
           "total": 1273,
           "percentage": 93.79
@@ -814,12 +814,6 @@
       "changeFromLastWeek": 0,
       "trendLast8Weeks": [
         {
-          "week": "2026-10-12",
-          "passed": 1277,
-          "total": 1277,
-          "percentage": 100
-        },
-        {
           "week": "2026-10-19",
           "passed": 1277,
           "total": 1277,
@@ -857,6 +851,12 @@
         },
         {
           "week": "2026-11-30",
+          "passed": 1277,
+          "total": 1277,
+          "percentage": 100
+        },
+        {
+          "week": "2026-12-07",
           "passed": 1277,
           "total": 1277,
           "percentage": 100
@@ -873,12 +873,6 @@
       "changeFromLastWeek": 0,
       "trendLast8Weeks": [
         {
-          "week": "2026-10-12",
-          "passed": 1274,
-          "total": 1275,
-          "percentage": 99.92
-        },
-        {
           "week": "2026-10-19",
           "passed": 1274,
           "total": 1275,
@@ -916,6 +910,12 @@
         },
         {
           "week": "2026-11-30",
+          "passed": 1274,
+          "total": 1275,
+          "percentage": 99.92
+        },
+        {
+          "week": "2026-12-07",
           "passed": 1274,
           "total": 1275,
           "percentage": 99.92
@@ -932,12 +932,6 @@
       "changeFromLastWeek": 0,
       "trendLast8Weeks": [
         {
-          "week": "2026-10-12",
-          "passed": 1277,
-          "total": 1277,
-          "percentage": 100
-        },
-        {
           "week": "2026-10-19",
           "passed": 1277,
           "total": 1277,
@@ -975,6 +969,12 @@
         },
         {
           "week": "2026-11-30",
+          "passed": 1277,
+          "total": 1277,
+          "percentage": 100
+        },
+        {
+          "week": "2026-12-07",
           "passed": 1277,
           "total": 1277,
           "percentage": 100
@@ -991,12 +991,6 @@
       "changeFromLastWeek": 0,
       "trendLast8Weeks": [
         {
-          "week": "2026-10-12",
-          "passed": 1268,
-          "total": 1271,
-          "percentage": 99.76
-        },
-        {
           "week": "2026-10-19",
           "passed": 1268,
           "total": 1271,
@@ -1034,6 +1028,12 @@
         },
         {
           "week": "2026-11-30",
+          "passed": 1268,
+          "total": 1271,
+          "percentage": 99.76
+        },
+        {
+          "week": "2026-12-07",
           "passed": 1268,
           "total": 1271,
           "percentage": 99.76
@@ -1050,12 +1050,6 @@
       "changeFromLastWeek": 0,
       "trendLast8Weeks": [
         {
-          "week": "2026-10-12",
-          "passed": 1277,
-          "total": 1277,
-          "percentage": 100
-        },
-        {
           "week": "2026-10-19",
           "passed": 1277,
           "total": 1277,
@@ -1093,6 +1087,12 @@
         },
         {
           "week": "2026-11-30",
+          "passed": 1277,
+          "total": 1277,
+          "percentage": 100
+        },
+        {
+          "week": "2026-12-07",
           "passed": 1277,
           "total": 1277,
           "percentage": 100
@@ -1109,12 +1109,6 @@
       "changeFromLastWeek": 0,
       "trendLast8Weeks": [
         {
-          "week": "2026-10-12",
-          "passed": 1267,
-          "total": 1277,
-          "percentage": 99.22
-        },
-        {
           "week": "2026-10-19",
           "passed": 1267,
           "total": 1277,
@@ -1152,6 +1146,12 @@
         },
         {
           "week": "2026-11-30",
+          "passed": 1267,
+          "total": 1277,
+          "percentage": 99.22
+        },
+        {
+          "week": "2026-12-07",
           "passed": 1267,
           "total": 1277,
           "percentage": 99.22
@@ -1168,12 +1168,6 @@
       "changeFromLastWeek": 0,
       "trendLast8Weeks": [
         {
-          "week": "2026-10-12",
-          "passed": 1277,
-          "total": 1277,
-          "percentage": 100
-        },
-        {
           "week": "2026-10-19",
           "passed": 1277,
           "total": 1277,
@@ -1211,6 +1205,12 @@
         },
         {
           "week": "2026-11-30",
+          "passed": 1277,
+          "total": 1277,
+          "percentage": 100
+        },
+        {
+          "week": "2026-12-07",
           "passed": 1277,
           "total": 1277,
           "percentage": 100
@@ -1227,12 +1227,6 @@
       "changeFromLastWeek": 0,
       "trendLast8Weeks": [
         {
-          "week": "2026-10-12",
-          "passed": 1277,
-          "total": 1277,
-          "percentage": 100
-        },
-        {
           "week": "2026-10-19",
           "passed": 1277,
           "total": 1277,
@@ -1270,6 +1264,12 @@
         },
         {
           "week": "2026-11-30",
+          "passed": 1277,
+          "total": 1277,
+          "percentage": 100
+        },
+        {
+          "week": "2026-12-07",
           "passed": 1277,
           "total": 1277,
           "percentage": 100
@@ -1286,12 +1286,6 @@
       "changeFromLastWeek": 0,
       "trendLast8Weeks": [
         {
-          "week": "2026-10-12",
-          "passed": 1277,
-          "total": 1277,
-          "percentage": 100
-        },
-        {
           "week": "2026-10-19",
           "passed": 1277,
           "total": 1277,
@@ -1329,6 +1323,12 @@
         },
         {
           "week": "2026-11-30",
+          "passed": 1277,
+          "total": 1277,
+          "percentage": 100
+        },
+        {
+          "week": "2026-12-07",
           "passed": 1277,
           "total": 1277,
           "percentage": 100
@@ -1345,12 +1345,6 @@
       "changeFromLastWeek": 0,
       "trendLast8Weeks": [
         {
-          "week": "2026-10-12",
-          "passed": 1277,
-          "total": 1277,
-          "percentage": 100
-        },
-        {
           "week": "2026-10-19",
           "passed": 1277,
           "total": 1277,
@@ -1388,6 +1382,12 @@
         },
         {
           "week": "2026-11-30",
+          "passed": 1277,
+          "total": 1277,
+          "percentage": 100
+        },
+        {
+          "week": "2026-12-07",
           "passed": 1277,
           "total": 1277,
           "percentage": 100
@@ -1404,12 +1404,6 @@
       "changeFromLastWeek": 0,
       "trendLast8Weeks": [
         {
-          "week": "2026-10-12",
-          "passed": 1277,
-          "total": 1277,
-          "percentage": 100
-        },
-        {
           "week": "2026-10-19",
           "passed": 1277,
           "total": 1277,
@@ -1447,6 +1441,12 @@
         },
         {
           "week": "2026-11-30",
+          "passed": 1277,
+          "total": 1277,
+          "percentage": 100
+        },
+        {
+          "week": "2026-12-07",
           "passed": 1277,
           "total": 1277,
           "percentage": 100
@@ -1463,12 +1463,6 @@
       "changeFromLastWeek": 0,
       "trendLast8Weeks": [
         {
-          "week": "2026-10-12",
-          "passed": 1277,
-          "total": 1277,
-          "percentage": 100
-        },
-        {
           "week": "2026-10-19",
           "passed": 1277,
           "total": 1277,
@@ -1506,6 +1500,12 @@
         },
         {
           "week": "2026-11-30",
+          "passed": 1277,
+          "total": 1277,
+          "percentage": 100
+        },
+        {
+          "week": "2026-12-07",
           "passed": 1277,
           "total": 1277,
           "percentage": 100
@@ -1522,12 +1522,6 @@
       "changeFromLastWeek": 0,
       "trendLast8Weeks": [
         {
-          "week": "2026-10-12",
-          "passed": 1271,
-          "total": 1275,
-          "percentage": 99.69
-        },
-        {
           "week": "2026-10-19",
           "passed": 1271,
           "total": 1275,
@@ -1565,6 +1559,12 @@
         },
         {
           "week": "2026-11-30",
+          "passed": 1271,
+          "total": 1275,
+          "percentage": 99.69
+        },
+        {
+          "week": "2026-12-07",
           "passed": 1271,
           "total": 1275,
           "percentage": 99.69
@@ -1581,12 +1581,6 @@
       "changeFromLastWeek": 0,
       "trendLast8Weeks": [
         {
-          "week": "2026-10-12",
-          "passed": 1268,
-          "total": 1273,
-          "percentage": 99.61
-        },
-        {
           "week": "2026-10-19",
           "passed": 1268,
           "total": 1273,
@@ -1624,6 +1618,12 @@
         },
         {
           "week": "2026-11-30",
+          "passed": 1268,
+          "total": 1273,
+          "percentage": 99.61
+        },
+        {
+          "week": "2026-12-07",
           "passed": 1268,
           "total": 1273,
           "percentage": 99.61
@@ -1640,12 +1640,6 @@
       "changeFromLastWeek": 0,
       "trendLast8Weeks": [
         {
-          "week": "2026-10-12",
-          "passed": 1275,
-          "total": 1275,
-          "percentage": 100
-        },
-        {
           "week": "2026-10-19",
           "passed": 1275,
           "total": 1275,
@@ -1683,6 +1677,12 @@
         },
         {
           "week": "2026-11-30",
+          "passed": 1275,
+          "total": 1275,
+          "percentage": 100
+        },
+        {
+          "week": "2026-12-07",
           "passed": 1275,
           "total": 1275,
           "percentage": 100
@@ -1699,12 +1699,6 @@
       "changeFromLastWeek": 0,
       "trendLast8Weeks": [
         {
-          "week": "2026-10-12",
-          "passed": 1277,
-          "total": 1277,
-          "percentage": 100
-        },
-        {
           "week": "2026-10-19",
           "passed": 1277,
           "total": 1277,
@@ -1742,6 +1736,12 @@
         },
         {
           "week": "2026-11-30",
+          "passed": 1277,
+          "total": 1277,
+          "percentage": 100
+        },
+        {
+          "week": "2026-12-07",
           "passed": 1277,
           "total": 1277,
           "percentage": 100
@@ -1758,12 +1758,6 @@
       "changeFromLastWeek": 0,
       "trendLast8Weeks": [
         {
-          "week": "2026-10-12",
-          "passed": 1235,
-          "total": 1240,
-          "percentage": 99.6
-        },
-        {
           "week": "2026-10-19",
           "passed": 1235,
           "total": 1240,
@@ -1801,6 +1795,12 @@
         },
         {
           "week": "2026-11-30",
+          "passed": 1235,
+          "total": 1240,
+          "percentage": 99.6
+        },
+        {
+          "week": "2026-12-07",
           "passed": 1235,
           "total": 1240,
           "percentage": 99.6
@@ -1817,12 +1817,6 @@
       "changeFromLastWeek": 0,
       "trendLast8Weeks": [
         {
-          "week": "2026-10-12",
-          "passed": 1277,
-          "total": 1277,
-          "percentage": 100
-        },
-        {
           "week": "2026-10-19",
           "passed": 1277,
           "total": 1277,
@@ -1860,6 +1854,12 @@
         },
         {
           "week": "2026-11-30",
+          "passed": 1277,
+          "total": 1277,
+          "percentage": 100
+        },
+        {
+          "week": "2026-12-07",
           "passed": 1277,
           "total": 1277,
           "percentage": 100
@@ -1876,12 +1876,6 @@
       "changeFromLastWeek": 0,
       "trendLast8Weeks": [
         {
-          "week": "2026-10-12",
-          "passed": 1225,
-          "total": 1273,
-          "percentage": 96.23
-        },
-        {
           "week": "2026-10-19",
           "passed": 1225,
           "total": 1273,
@@ -1919,6 +1913,12 @@
         },
         {
           "week": "2026-11-30",
+          "passed": 1225,
+          "total": 1273,
+          "percentage": 96.23
+        },
+        {
+          "week": "2026-12-07",
           "passed": 1225,
           "total": 1273,
           "percentage": 96.23
@@ -1935,12 +1935,6 @@
       "changeFromLastWeek": 0,
       "trendLast8Weeks": [
         {
-          "week": "2026-10-12",
-          "passed": 1029,
-          "total": 1064,
-          "percentage": 96.71
-        },
-        {
           "week": "2026-10-19",
           "passed": 1029,
           "total": 1064,
@@ -1978,6 +1972,12 @@
         },
         {
           "week": "2026-11-30",
+          "passed": 1029,
+          "total": 1064,
+          "percentage": 96.71
+        },
+        {
+          "week": "2026-12-07",
           "passed": 1029,
           "total": 1064,
           "percentage": 96.71
@@ -1994,12 +1994,6 @@
       "changeFromLastWeek": 0,
       "trendLast8Weeks": [
         {
-          "week": "2026-10-12",
-          "passed": 1221,
-          "total": 1263,
-          "percentage": 96.67
-        },
-        {
           "week": "2026-10-19",
           "passed": 1221,
           "total": 1263,
@@ -2037,6 +2031,12 @@
         },
         {
           "week": "2026-11-30",
+          "passed": 1221,
+          "total": 1263,
+          "percentage": 96.67
+        },
+        {
+          "week": "2026-12-07",
           "passed": 1221,
           "total": 1263,
           "percentage": 96.67
@@ -2053,12 +2053,6 @@
       "changeFromLastWeek": 0,
       "trendLast8Weeks": [
         {
-          "week": "2026-10-12",
-          "passed": 1174,
-          "total": 1277,
-          "percentage": 91.93
-        },
-        {
           "week": "2026-10-19",
           "passed": 1174,
           "total": 1277,
@@ -2096,6 +2090,12 @@
         },
         {
           "week": "2026-11-30",
+          "passed": 1174,
+          "total": 1277,
+          "percentage": 91.93
+        },
+        {
+          "week": "2026-12-07",
           "passed": 1174,
           "total": 1277,
           "percentage": 91.93
@@ -2112,12 +2112,6 @@
       "changeFromLastWeek": 0,
       "trendLast8Weeks": [
         {
-          "week": "2026-10-12",
-          "passed": 1273,
-          "total": 1277,
-          "percentage": 99.69
-        },
-        {
           "week": "2026-10-19",
           "passed": 1273,
           "total": 1277,
@@ -2155,6 +2149,12 @@
         },
         {
           "week": "2026-11-30",
+          "passed": 1273,
+          "total": 1277,
+          "percentage": 99.69
+        },
+        {
+          "week": "2026-12-07",
           "passed": 1273,
           "total": 1277,
           "percentage": 99.69
@@ -2171,12 +2171,6 @@
       "changeFromLastWeek": 0,
       "trendLast8Weeks": [
         {
-          "week": "2026-10-12",
-          "passed": 1277,
-          "total": 1277,
-          "percentage": 100
-        },
-        {
           "week": "2026-10-19",
           "passed": 1277,
           "total": 1277,
@@ -2214,6 +2208,12 @@
         },
         {
           "week": "2026-11-30",
+          "passed": 1277,
+          "total": 1277,
+          "percentage": 100
+        },
+        {
+          "week": "2026-12-07",
           "passed": 1277,
           "total": 1277,
           "percentage": 100
@@ -2230,12 +2230,6 @@
       "changeFromLastWeek": 0,
       "trendLast8Weeks": [
         {
-          "week": "2026-10-12",
-          "passed": 1154,
-          "total": 1277,
-          "percentage": 90.37
-        },
-        {
           "week": "2026-10-19",
           "passed": 1154,
           "total": 1277,
@@ -2273,6 +2267,12 @@
         },
         {
           "week": "2026-11-30",
+          "passed": 1154,
+          "total": 1277,
+          "percentage": 90.37
+        },
+        {
+          "week": "2026-12-07",
           "passed": 1154,
           "total": 1277,
           "percentage": 90.37
@@ -2289,12 +2289,6 @@
       "changeFromLastWeek": 0,
       "trendLast8Weeks": [
         {
-          "week": "2026-10-12",
-          "passed": 1277,
-          "total": 1277,
-          "percentage": 100
-        },
-        {
           "week": "2026-10-19",
           "passed": 1277,
           "total": 1277,
@@ -2332,6 +2326,12 @@
         },
         {
           "week": "2026-11-30",
+          "passed": 1277,
+          "total": 1277,
+          "percentage": 100
+        },
+        {
+          "week": "2026-12-07",
           "passed": 1277,
           "total": 1277,
           "percentage": 100
@@ -2348,12 +2348,6 @@
       "changeFromLastWeek": 0,
       "trendLast8Weeks": [
         {
-          "week": "2026-10-12",
-          "passed": 1267,
-          "total": 1277,
-          "percentage": 99.22
-        },
-        {
           "week": "2026-10-19",
           "passed": 1267,
           "total": 1277,
@@ -2391,6 +2385,12 @@
         },
         {
           "week": "2026-11-30",
+          "passed": 1267,
+          "total": 1277,
+          "percentage": 99.22
+        },
+        {
+          "week": "2026-12-07",
           "passed": 1267,
           "total": 1277,
           "percentage": 99.22
@@ -2407,12 +2407,6 @@
       "changeFromLastWeek": 0,
       "trendLast8Weeks": [
         {
-          "week": "2026-10-12",
-          "passed": 1277,
-          "total": 1277,
-          "percentage": 100
-        },
-        {
           "week": "2026-10-19",
           "passed": 1277,
           "total": 1277,
@@ -2453,6 +2447,12 @@
           "passed": 1277,
           "total": 1277,
           "percentage": 100
+        },
+        {
+          "week": "2026-12-07",
+          "passed": 1277,
+          "total": 1277,
+          "percentage": 100
         }
       ],
       "adoptionVelocity": "slow",
@@ -2462,24 +2462,24 @@
   "activityHealth": [
     {
       "implementation": "jsonschema (Python)",
-      "openIssues": 56,
-      "openPRs": 5,
-      "avgResponseTimeDays": 299.5,
-      "avgResponseTimeHours": 7188,
-      "openIssuesTrend": "stable",
-      "medianResolutionDays": 449,
+      "openIssues": 57,
+      "openPRs": 4,
+      "avgResponseTimeDays": 296,
+      "avgResponseTimeHours": 7104,
+      "openIssuesTrend": "increasing",
+      "medianResolutionDays": 444,
       "health": "slow",
       "responsiveness": "slow",
-      "communityFeedbackSignal": "neutral"
+      "communityFeedbackSignal": "needs_attention"
     },
     {
       "implementation": "opis/json-schema",
       "openIssues": 12,
-      "openPRs": 4,
-      "avgResponseTimeDays": 178.7,
-      "avgResponseTimeHours": 4288.8,
+      "openPRs": 5,
+      "avgResponseTimeDays": 180.4,
+      "avgResponseTimeHours": 4329.6,
       "openIssuesTrend": "stable",
-      "medianResolutionDays": 268,
+      "medianResolutionDays": 270,
       "health": "slow",
       "responsiveness": "slow",
       "communityFeedbackSignal": "neutral"
@@ -2488,34 +2488,34 @@
       "implementation": "boon",
       "openIssues": 9,
       "openPRs": 2,
-      "avgResponseTimeDays": 190.8,
-      "avgResponseTimeHours": 4579.2,
+      "avgResponseTimeDays": 192.6,
+      "avgResponseTimeHours": 4622.4,
       "openIssuesTrend": "stable",
-      "medianResolutionDays": 286,
+      "medianResolutionDays": 288,
       "health": "slow",
       "responsiveness": "slow",
       "communityFeedbackSignal": "neutral"
     },
     {
       "implementation": "jsoncons",
-      "openIssues": 22,
-      "openPRs": 3,
-      "avgResponseTimeDays": 173.9,
-      "avgResponseTimeHours": 4173.6,
-      "openIssuesTrend": "stable",
-      "medianResolutionDays": 260,
+      "openIssues": 21,
+      "openPRs": 2,
+      "avgResponseTimeDays": 183.8,
+      "avgResponseTimeHours": 4411.2,
+      "openIssuesTrend": "decreasing",
+      "medianResolutionDays": 275,
       "health": "slow",
       "responsiveness": "slow",
       "communityFeedbackSignal": "neutral"
     },
     {
       "implementation": "networknt",
-      "openIssues": 1,
-      "openPRs": 3,
-      "avgResponseTimeDays": 67,
-      "avgResponseTimeHours": 1608,
-      "openIssuesTrend": "stable",
-      "medianResolutionDays": 100,
+      "openIssues": 2,
+      "openPRs": 4,
+      "avgResponseTimeDays": 34.8,
+      "avgResponseTimeHours": 835.2,
+      "openIssuesTrend": "increasing",
+      "medianResolutionDays": 52,
       "health": "slow",
       "responsiveness": "slow",
       "communityFeedbackSignal": "positive"
@@ -2524,22 +2524,22 @@
       "implementation": "rc-circe",
       "openIssues": 2,
       "openPRs": 0,
-      "avgResponseTimeDays": 405.9,
-      "avgResponseTimeHours": 9741.6,
+      "avgResponseTimeDays": 407.7,
+      "avgResponseTimeHours": 9784.8,
       "openIssuesTrend": "stable",
-      "medianResolutionDays": 608,
+      "medianResolutionDays": 611,
       "health": "slow",
       "responsiveness": "slow",
       "communityFeedbackSignal": "neutral"
     },
     {
       "implementation": "openapi-processor",
-      "openIssues": 16,
+      "openIssues": 17,
       "openPRs": 1,
-      "avgResponseTimeDays": 264,
-      "avgResponseTimeHours": 6336,
-      "openIssuesTrend": "stable",
-      "medianResolutionDays": 396,
+      "avgResponseTimeDays": 250.1,
+      "avgResponseTimeHours": 6002.4,
+      "openIssuesTrend": "increasing",
+      "medianResolutionDays": 375,
       "health": "slow",
       "responsiveness": "slow",
       "communityFeedbackSignal": "neutral"
@@ -2548,10 +2548,10 @@
       "implementation": "jsonschemafriend",
       "openIssues": 25,
       "openPRs": 15,
-      "avgResponseTimeDays": 334.3,
-      "avgResponseTimeHours": 8023.2,
+      "avgResponseTimeDays": 336,
+      "avgResponseTimeHours": 8064,
       "openIssuesTrend": "stable",
-      "medianResolutionDays": 501,
+      "medianResolutionDays": 504,
       "health": "slow",
       "responsiveness": "slow",
       "communityFeedbackSignal": "positive"
@@ -2559,23 +2559,23 @@
     {
       "implementation": "sjf4j",
       "openIssues": 2,
-      "openPRs": 1,
-      "avgResponseTimeDays": 42,
-      "avgResponseTimeHours": 1008,
+      "openPRs": 2,
+      "avgResponseTimeDays": 43.7,
+      "avgResponseTimeHours": 1048.8,
       "openIssuesTrend": "stable",
-      "medianResolutionDays": 63,
+      "medianResolutionDays": 65,
       "health": "slow",
       "responsiveness": "slow",
-      "communityFeedbackSignal": "neutral"
+      "communityFeedbackSignal": "positive"
     },
     {
       "implementation": "jsonschema-rs",
-      "openIssues": 10,
-      "openPRs": 9,
-      "avgResponseTimeDays": 90.3,
-      "avgResponseTimeHours": 2167.2,
-      "openIssuesTrend": "stable",
-      "medianResolutionDays": 135,
+      "openIssues": 9,
+      "openPRs": 11,
+      "avgResponseTimeDays": 102,
+      "avgResponseTimeHours": 2448,
+      "openIssuesTrend": "decreasing",
+      "medianResolutionDays": 153,
       "health": "slow",
       "responsiveness": "slow",
       "communityFeedbackSignal": "positive"
@@ -2584,10 +2584,10 @@
       "implementation": "kmp-validator",
       "openIssues": 8,
       "openPRs": 9,
-      "avgResponseTimeDays": 197.1,
-      "avgResponseTimeHours": 4730.4,
+      "avgResponseTimeDays": 198.9,
+      "avgResponseTimeHours": 4773.6,
       "openIssuesTrend": "stable",
-      "medianResolutionDays": 295,
+      "medianResolutionDays": 298,
       "health": "slow",
       "responsiveness": "slow",
       "communityFeedbackSignal": "positive"
@@ -2595,11 +2595,11 @@
     {
       "implementation": "blaze",
       "openIssues": 14,
-      "openPRs": 10,
-      "avgResponseTimeDays": 139.3,
-      "avgResponseTimeHours": 3343.2,
+      "openPRs": 11,
+      "avgResponseTimeDays": 141.1,
+      "avgResponseTimeHours": 3386.4,
       "openIssuesTrend": "stable",
-      "medianResolutionDays": 208,
+      "medianResolutionDays": 211,
       "health": "slow",
       "responsiveness": "slow",
       "communityFeedbackSignal": "positive"
@@ -2607,11 +2607,11 @@
     {
       "implementation": "jsonschema (Go)",
       "openIssues": 20,
-      "openPRs": 29,
-      "avgResponseTimeDays": 115,
-      "avgResponseTimeHours": 2760,
+      "openPRs": 30,
+      "avgResponseTimeDays": 110,
+      "avgResponseTimeHours": 2640,
       "openIssuesTrend": "stable",
-      "medianResolutionDays": 172,
+      "medianResolutionDays": 165,
       "health": "slow",
       "responsiveness": "slow",
       "communityFeedbackSignal": "positive"
@@ -2620,10 +2620,10 @@
       "implementation": "dev.harrel.json-schema",
       "openIssues": 3,
       "openPRs": 3,
-      "avgResponseTimeDays": 132.9,
-      "avgResponseTimeHours": 3189.6,
+      "avgResponseTimeDays": 134.7,
+      "avgResponseTimeHours": 3232.8,
       "openIssuesTrend": "stable",
-      "medianResolutionDays": 199,
+      "medianResolutionDays": 202,
       "health": "slow",
       "responsiveness": "slow",
       "communityFeedbackSignal": "positive"
@@ -2644,22 +2644,22 @@
       "implementation": "Newtonsoft.Json.Schema",
       "openIssues": 69,
       "openPRs": 3,
-      "avgResponseTimeDays": 506.9,
-      "avgResponseTimeHours": 12165.6,
+      "avgResponseTimeDays": 508.6,
+      "avgResponseTimeHours": 12206.4,
       "openIssuesTrend": "stable",
-      "medianResolutionDays": 760,
+      "medianResolutionDays": 762,
       "health": "slow",
       "responsiveness": "slow",
       "communityFeedbackSignal": "needs_attention"
     },
     {
       "implementation": "JsonSchema.Net",
-      "openIssues": 18,
+      "openIssues": 15,
       "openPRs": 2,
-      "avgResponseTimeDays": 148.2,
-      "avgResponseTimeHours": 3556.8,
-      "openIssuesTrend": "increasing",
-      "medianResolutionDays": 222,
+      "avgResponseTimeDays": 179.5,
+      "avgResponseTimeHours": 4308,
+      "openIssuesTrend": "decreasing",
+      "medianResolutionDays": 269,
       "health": "slow",
       "responsiveness": "slow",
       "communityFeedbackSignal": "neutral"
@@ -2679,11 +2679,11 @@
     {
       "implementation": "schemasafe",
       "openIssues": 16,
-      "openPRs": 3,
-      "avgResponseTimeDays": 338.6,
-      "avgResponseTimeHours": 8126.4,
+      "openPRs": 4,
+      "avgResponseTimeDays": 340.4,
+      "avgResponseTimeHours": 8169.6,
       "openIssuesTrend": "stable",
-      "medianResolutionDays": 507,
+      "medianResolutionDays": 510,
       "health": "slow",
       "responsiveness": "slow",
       "communityFeedbackSignal": "neutral"
@@ -2692,22 +2692,22 @@
       "implementation": "Corvus.JsonSchema",
       "openIssues": 9,
       "openPRs": 0,
-      "avgResponseTimeDays": 22.5,
-      "avgResponseTimeHours": 540,
+      "avgResponseTimeDays": 24.3,
+      "avgResponseTimeHours": 583.2,
       "openIssuesTrend": "stable",
-      "medianResolutionDays": 33,
+      "medianResolutionDays": 36,
       "health": "slow",
       "responsiveness": "slow",
       "communityFeedbackSignal": "neutral"
     },
     {
       "implementation": "cfworker",
-      "openIssues": 8,
-      "openPRs": 0,
-      "avgResponseTimeDays": 467.4,
-      "avgResponseTimeHours": 11217.6,
-      "openIssuesTrend": "stable",
-      "medianResolutionDays": 701,
+      "openIssues": 9,
+      "openPRs": 2,
+      "avgResponseTimeDays": 417.1,
+      "avgResponseTimeHours": 10010.4,
+      "openIssuesTrend": "increasing",
+      "medianResolutionDays": 625,
       "health": "slow",
       "responsiveness": "slow",
       "communityFeedbackSignal": "neutral"
@@ -2716,10 +2716,10 @@
       "implementation": "ajv",
       "openIssues": 100,
       "openPRs": 100,
-      "avgResponseTimeDays": 121.3,
-      "avgResponseTimeHours": 2911.2,
+      "avgResponseTimeDays": 116.9,
+      "avgResponseTimeHours": 2805.6,
       "openIssuesTrend": "stable",
-      "medianResolutionDays": 181,
+      "medianResolutionDays": 175,
       "health": "slow",
       "responsiveness": "slow",
       "communityFeedbackSignal": "positive"
@@ -2728,10 +2728,10 @@
       "implementation": "ajv-plus",
       "openIssues": 11,
       "openPRs": 7,
-      "avgResponseTimeDays": 109.6,
-      "avgResponseTimeHours": 2630.4,
+      "avgResponseTimeDays": 111.3,
+      "avgResponseTimeHours": 2671.2,
       "openIssuesTrend": "stable",
-      "medianResolutionDays": 164,
+      "medianResolutionDays": 166,
       "health": "slow",
       "responsiveness": "slow",
       "communityFeedbackSignal": "positive"
@@ -2739,23 +2739,23 @@
     {
       "implementation": "vscode-json-languageservice",
       "openIssues": 69,
-      "openPRs": 27,
-      "avgResponseTimeDays": 256.8,
-      "avgResponseTimeHours": 6163.2,
+      "openPRs": 32,
+      "avgResponseTimeDays": 258.6,
+      "avgResponseTimeHours": 6206.4,
       "openIssuesTrend": "stable",
-      "medianResolutionDays": 385,
+      "medianResolutionDays": 387,
       "health": "slow",
       "responsiveness": "slow",
       "communityFeedbackSignal": "neutral"
     },
     {
       "implementation": "hyperjump",
-      "openIssues": 24,
-      "openPRs": 13,
-      "avgResponseTimeDays": 37.8,
-      "avgResponseTimeHours": 907.2,
-      "openIssuesTrend": "stable",
-      "medianResolutionDays": 56,
+      "openIssues": 25,
+      "openPRs": 22,
+      "avgResponseTimeDays": 38,
+      "avgResponseTimeHours": 912,
+      "openIssuesTrend": "increasing",
+      "medianResolutionDays": 57,
       "health": "slow",
       "responsiveness": "slow",
       "communityFeedbackSignal": "positive"
@@ -2763,11 +2763,11 @@
     {
       "implementation": "json_schemer",
       "openIssues": 13,
-      "openPRs": 3,
-      "avgResponseTimeDays": 162,
-      "avgResponseTimeHours": 3888,
+      "openPRs": 5,
+      "avgResponseTimeDays": 163.8,
+      "avgResponseTimeHours": 3931.2,
       "openIssuesTrend": "stable",
-      "medianResolutionDays": 243,
+      "medianResolutionDays": 245,
       "health": "slow",
       "responsiveness": "slow",
       "communityFeedbackSignal": "neutral"
@@ -2788,10 +2788,10 @@
       "implementation": "JSON-Schema-Modern",
       "openIssues": 36,
       "openPRs": 0,
-      "avgResponseTimeDays": 425.1,
-      "avgResponseTimeHours": 10202.4,
+      "avgResponseTimeDays": 426.8,
+      "avgResponseTimeHours": 10243.2,
       "openIssuesTrend": "stable",
-      "medianResolutionDays": 637,
+      "medianResolutionDays": 640,
       "health": "slow",
       "responsiveness": "slow",
       "communityFeedbackSignal": "neutral"
@@ -2811,24 +2811,24 @@
     {
       "implementation": "jsv",
       "openIssues": 1,
-      "openPRs": 0,
-      "avgResponseTimeDays": 2.6,
-      "avgResponseTimeHours": 62.4,
-      "openIssuesTrend": "decreasing",
-      "medianResolutionDays": 3,
+      "openPRs": 1,
+      "avgResponseTimeDays": 4.3,
+      "avgResponseTimeHours": 103.2,
+      "openIssuesTrend": "stable",
+      "medianResolutionDays": 6,
       "health": "moderate",
-      "responsiveness": "quick",
-      "communityFeedbackSignal": "neutral"
+      "responsiveness": "moderate",
+      "communityFeedbackSignal": "positive"
     }
   ],
   "ecosystemMaturity": {
-    "compositeScore": 58,
+    "compositeScore": 56,
     "healthRating": "F",
     "dimensions": {
       "complianceStrength": 99,
-      "activityHealth": 27,
-      "adoptionMomentum": 37,
-      "communitySupport": 37
+      "activityHealth": 23,
+      "adoptionMomentum": 27,
+      "communitySupport": 43
     }
   }
 }
