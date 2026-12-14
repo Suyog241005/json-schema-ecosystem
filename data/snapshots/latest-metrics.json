@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-12-07T05:56:41.100Z",
+  "timestamp": "2026-12-14T12:11:11.979Z",
   "ajv": {
     "package": "ajv",
-    "weeklyDownloads": 564249988,
+    "weeklyDownloads": 575847009,
     "marketShare": "98.4%"
   },
   "hyperjump": {
     "package": "@hyperjump/json-schema",
-    "weeklyDownloads": 493957,
+    "weeklyDownloads": 500291,
     "marketShare": "0.1%"
   },
   "jsonschema": {
     "package": "jsonschema",
-    "weeklyDownloads": 8595070,
+    "weeklyDownloads": 8941978,
     "marketShare": "1.5%"
   },
-  "githubRepoCount": 5775,
+  "githubRepoCount": 5995,
   "githubHealth": {
     "active": 68,
     "stale": 32,
